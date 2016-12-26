@@ -33,7 +33,8 @@
 
 ###Using Spring to create objects
 * Create a Maven Project, add dependecies
-`    <dependency>`
+
+    `<dependency>`
       `<groupId>org.springframework</groupId>`
       `<artifactId>spring-context</artifactId>`
       `<version>4.3.1.RELEASE</version>`

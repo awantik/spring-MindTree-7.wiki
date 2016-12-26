@@ -14,13 +14,13 @@
 * Dependency Class - e.g. Car, The class which is being dependent on.
 
 ### Definations
-* Beans - Object of a POJO class
+* Beans - Object of a POJO classes.
 * Container - Holder of all beans
 
 ## Annotations
 1. @Configuration - This tells spring framework about the class that is capable of providing functions to create beans 
 2. @Bean - This tells spring framework about the functions capable of creating beans 
-3. @Scope - This tells spring the object type - singleton or prototype
+3. @Scope - This tells spring the object type - singleton or prototype. 
 
 ### What Spring provides ?
 * It takes the responsibility of object creation & entire life-cycle.
@@ -40,5 +40,28 @@
     `<version>4.3.1.RELEASE</version>`
     `</dependency>`
 
+###ApplicationContext
+* This is an interface provided by Spring Framework.
+* The main purpose of application context is to provide configuration to the spring application.
+* There are many implementation of this interface
+  - AbstractApplicationContext
+  - FileSystemXmlApplicationContext
+  - AnnotationConfigApplicationContex
+  - XmlWebApplicationContext
 
+* For e.g. AnnotationConfigApplicationContex takes class name as an input. This class provides mechanism to build beans. 
+  - When we run the application, spring take's the argument class of AnnotationConfigApplicationContex.
+  - @Configuration tells spring framework that this class will contain functions that is capable of creating beans.
+  - @Bean tells spring that the function following it should be executed to create beans in the startup.
+  - The beans will be floating in the Spring Container.
+
+###Type of Beans
+* Unnamed Beans - beans created without name @Bean. It should be only one, or else creates confusion to spring framework.This is also known as wiring by type.
+* Named Beans - beans created with name  @Bean(name="bata2"). This is used in wiring by name.
+ 
+###Scope
+* Singleton/Default - On every getbean, it returns reference of the same object. The only bean gets created during bootup. 
+* Propotype - On every getbean, it returns reference of new object. The bean is created during getContext.
+* Request - The bean with @Request scope is alive in the lifetime request message only.
+* Session - The bean with @Session scope is alive in the lifetime request message only.
   

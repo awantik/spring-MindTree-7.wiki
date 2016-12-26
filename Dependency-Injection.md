@@ -22,7 +22,7 @@
 2. @Bean - This tells spring framework about the functions capable of creating beans 
 3. @Scope - This tells spring the object type - singleton or prototype
 
-## What Spring provides ?
+### What Spring provides ?
 * It takes the responsibility of object creation & entire life-cycle.
 * It creates both dependent class objects & dependency class objects.
 * It wires/develops the responsibility of correcting objects/beans of different classes.
@@ -31,7 +31,13 @@
 * AnnotationConfigApplicationContext - Implementation class
 * Beans by default are singleton.@Scope can be used to make them prototype
 
-
+###Using Spring to create objects
+* Create a Maven Project, add dependecies
+`    <dependency>`
+      `<groupId>org.springframework</groupId>`
+      `<artifactId>spring-context</artifactId>`
+      `<version>4.3.1.RELEASE</version>`
+    `</dependency> `
 
 
   

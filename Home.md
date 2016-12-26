@@ -14,13 +14,13 @@
 * Spring Transaction 
 * Logging 
 * Spring Security 
-* ---Additional Topics--
 * Spring Caching 
 * Spring JPA 
 * Spring JMS 
 * Spring Validation 
 * Spring Security Password in Database 
 * Interceptor
+* ---Additional Topics--
 * Spring WebFlow
 * Spring Expressions
 * Spring Exceptions

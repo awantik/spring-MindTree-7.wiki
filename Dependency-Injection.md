@@ -1,3 +1,6 @@
+###IoC
+* IoC is a mechanism where objects define their dependencies, that is, the objects they work together. The container/spring injects those dependencies after creation of beans. This is inverse of regular process & hence called Inversion of Control. This is same as dependency injection. 
+
 1. If there are two completely unrelated classes, changes in one will have no impact on other. 
 2. Classes cannot work without relationships with other classes.
 3. So, there needs to be a mechanism to connecting classes (dependency).

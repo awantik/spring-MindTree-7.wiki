@@ -3,6 +3,7 @@ http://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.ht
 ###Spring AOP Overview
 * Cross cutting concerns - logging, security, transaction etc. Functionalities which are not business specific but spans across all business modules.  
 * The main purpose of AOP is that you don't pollute the business logic code. We keep the cross-cutting concerns in separate classes also known as aspect classes - Logger Classes, Security Classes.
+* Objects/Beans need to be created from Spring container for AOP to get into action.
 
 Spring AOP takes out the direct dependency of cros-scutting tasks from classes that we can’t achieve through normal object 
 oriented programming model. For example, we can have a separate class for logging but again the functional classes will 

@@ -73,3 +73,4 @@
 * During bootup reading bean configuration file, spring would have created beans.
 * By Type - Spring tries to find dependency bean of dependent class using only type information. If no confusion is raised ( not a case of multiple beans of same type )
 * By Name - Using @Qualifier, application code can tell the specific bean the dependent class has dependency. And, it connects to it.
+* A Prototype bean can be dependent on singleton bean. And, vice-versa  

@@ -1,9 +1,9 @@
 #Course for 24 hours 
 * Spring DI 
+* Spring AOP 
 * Spring MVC - Static Resources, Rendering templates, Images, Form Upload 
 * Spring MVC - File Upload 
 * Spring JUnit 
-* Spring AOP 
 * Custom Annotation
 * Spring Hibernate-MVC Project
 * Spring Boot 

@@ -1,10 +1,10 @@
 #Course for 24 hours 
-* Spring DI 
-* Spring AOP 
-* Spring MVC - Static Resources, Rendering templates, Images, Form Upload 
+* Spring DI _Done_
+* Spring AOP _Done_
+* Spring MVC - Static Resources, Rendering templates, Images, Form Upload _Done_
 * Spring MVC - File Upload 
-* Spring JUnit 
 * Custom Annotation
+* Spring JUnit 
 * Spring Hibernate-MVC Project
 * Spring Boot 
 * Spring Schedular, Batch 

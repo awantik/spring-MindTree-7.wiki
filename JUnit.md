@@ -11,7 +11,7 @@ Frameworks running on top of JUnit - HttpUnit, ServletUnit, JSFUnit, JWebUnit
 
 ##Annotations in Test Class
 ###@Test
-These are the testcases to be executed
+These are the testcases to be executed. Class containing functions annotated with @Test are called test case class.
 
 ###@BeforeClass
 These are the functions to be executed before any test cases of the class gets executed

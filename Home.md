@@ -2,8 +2,8 @@
 * Spring DI _Done_
 * Spring AOP _Done_
 * Spring MVC - Static Resources, Rendering templates, Images, Form Upload _Done_
-* Spring MVC - File Upload 
-* Custom Annotation
+* Spring MVC - File Upload _Done_
+* Custom Annotation _Done_
 * Spring JUnit 
 * Spring Hibernate-MVC Project
 * Spring Boot 

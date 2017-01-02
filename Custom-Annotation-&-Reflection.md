@@ -22,10 +22,10 @@
 * Use 'default' to assign default value to member
 
 ##Retention Policy
-* Determines where Annotation will be discarded
-  1. SOURCE - Discarded during compile time
-  2. CLASS - Discarded during runtime
-  3. RUNTIME - All annotations will be available to you in run-time for JVM
+* Annotation retention policy. The constants of this enumerated type describe the various policies for retaining annotations. They are used in conjunction with the Retention meta-annotation type to specify how long annotations are to be retained.
+  1. CLASS - Annotations are to be recorded in the class file by the compiler but need not be retained by the VM at run time.
+  2. RUNTIME - Annotations are to be recorded in the class file by the compiler and retained by the VM at run time, so they may be read reflectively.
+  3. SOURCE - Annotations are to be discarded by the compiler.
 
 ##Important Functions
 ###getAnnotations(AnnotationName.class)

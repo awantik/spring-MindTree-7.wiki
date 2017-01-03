@@ -47,7 +47,7 @@
 * Create a transactionmanager bean, this will have dependency on session-factory.
 
 ###Transactional
-* All the actions in a function that is annotated with @Transactional, will be complete or partially completed things will be rolled back.
+* All the actions in a function that is annotated with @Transactional, will be complete and partially completed things will be rolled back.
 
 ###Flow
 * Request reaches controller

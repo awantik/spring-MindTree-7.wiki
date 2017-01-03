@@ -1,7 +1,7 @@
-Steps to Create SpringMVC Project
+###Steps to Create SpringMVC Project
 * Create the following package -
   1. Controller - Provides controller functionalities
-  2. DAO  - Talks to hibernate
+  2. DAO  - Talks to hibernate in language that hibernate understands.
   3. Model  - Contains all models 
   4. Service - Models are class definitions, where their tables will be created in database.But, we need to provide services for the models. Possible services can be CURD operations. 
 
@@ -31,7 +31,7 @@ Steps to Create SpringMVC Project
 * SpringMVC annotation
 * Static Resources
 * InternalViewResolver
-* Package information of controller classes
+* Package name of controller classes
 * DataSource config -
    - DataSource is an object/bean which contains all the information of database connection.
 * SessionFactory bean requirement

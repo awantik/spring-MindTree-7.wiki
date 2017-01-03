@@ -44,11 +44,13 @@ Spring MVC is web development framework which used DI & have MVC Architecture.
 
 ##Configuration
 * Add dependencies in pom.xml
-`  <dependency>`
-    `<groupId>org.springframework</groupId>`
-    `<artifactId>spring-webmvc</artifactId>`
-    `<version>4.3.2.RELEASE</version>`
-  `</dependency> `
+
+    <dependency>
+     <groupId>org.springframework</groupId>
+     <artifactId>spring-webmvc</artifactId>
+     <version>4.3.2.RELEASE</version>
+    </dependency>
+
 * Need to have DispatcherServlet Configuration file
    - Controller Package Information
    - InternalViewResolver Object which does mapping between view name & view template

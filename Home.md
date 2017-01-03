@@ -6,7 +6,7 @@
 * Custom Annotation _Done_
 * Junit & Spring JUnit 
 * Spring Hibernate-MVC Project _Done_
-* Logging 
+* Logging _Done_
 * Spring Boot 
 * Spring Schedular, Batch 
 * Spring WebSocket 

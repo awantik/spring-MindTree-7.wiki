@@ -4,15 +4,15 @@
 * Spring MVC - Static Resources, Rendering templates, Images, Form Upload _Done_
 * Spring MVC - File Upload _Done_
 * Custom Annotation _Done_
-* Spring JUnit 
-* Spring Hibernate-MVC Project
+* Junit & Spring JUnit 
+* Spring Hibernate-MVC Project _Done_
+* Logging 
 * Spring Boot 
 * Spring Schedular, Batch 
 * Spring WebSocket 
 * Spring REST 
 * Accessing Twitter feeds 
 * Spring Transaction 
-* Logging 
 * Spring Security 
 * Spring Caching 
 * Spring JPA 

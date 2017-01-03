@@ -55,3 +55,11 @@
 * Services invokes DAO layer
 * DAO talks to hibernate
 * Hibernate talks to database.
+
+###Annotations
+@Component - Generic stereotype for any Spring-managed component
+@Repository - Stereotype for persistence layer
+@Service - Stereotype for service layer
+@Controller - Stereotype for controller class
+
+

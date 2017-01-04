@@ -35,14 +35,19 @@ This function will be executed after every test case of class
 ###Parameterized Test Cases
 * It is used to test functions that take arguments
 * You have collections of parameters defined & parameters should be annotated with @Parameters
-* Number of objects that get created for this case is same as number of elements in collection
+* Number of objects that get created for this case is same as number of elements in collection. This is done by parameterized class.
 * The test case will be executed as many number of times collection elements are there
 * Creates separate objects for each parameters so, information propagation won't happen between test cases.
 
-##RunWith
+##@RunWith
 When a class is annotated with RunWith or extends a class with @RunWith, JUnit will invoke associated class to run test cases.
 
 ###Categorized Test Cases
-
+* Test Classes can be assigned category using @Category
+* Category are defined using marker interfaces
+* To run a category of test case do @IncludeCategory({Optional.class})
+* The superset of all classes which is mentioned in @SuiteClasses
 
 ###SuitTest Cases
+* Execute all the classes mentioned in @SuiteClasses sequentially
+* Junit Runner needs Suite.class support to execute this

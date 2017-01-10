@@ -8,13 +8,13 @@
 * Spring Hibernate-MVC Project _Done_
 * Logging _Done_
 * Spring Boot _Done_
-* Spring Schedular, Batch 
+* Spring Schedular, Batch _Done_
 * Spring WebSocket 
-* Spring REST 
+* Spring REST _Done_
 * Accessing Twitter feeds 
-* Spring Transaction 
+* Spring Transaction _Done_ 
 * Spring Security 
-* Spring Caching 
+* Spring Caching _Done_
 * Spring JPA 
 * Spring JMS 
 * Spring Validation 

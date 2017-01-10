@@ -11,7 +11,7 @@
 * Spring Schedular, Batch _Done_
 * Spring WebSocket 
 * Spring REST _Done_
-* Accessing Twitter feeds 
+* Accessing Twitter feeds _Done_
 * Spring Transaction _Done_ 
 * Spring Security 
 * Spring Caching _Done_

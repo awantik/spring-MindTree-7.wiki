@@ -15,7 +15,7 @@
 * Spring Transaction _Done_ 
 * Spring Security 
 * Spring Caching _Done_
-* Spring JPA 
+* Spring JPA _Done_
 * Spring JMS _Done_
 * Spring Validation 
 * Spring Security Password in Database 

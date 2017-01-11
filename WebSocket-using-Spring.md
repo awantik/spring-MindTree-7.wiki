@@ -1,3 +1,5 @@
+Socket connection over browser using SockJS.
+
 ###Message Broker
 * Annotate messagebroker class with @EnableWebSocketMessageBroker
 * The entity in the websocket server, that receives message from client & decides where to forward & what to do. 

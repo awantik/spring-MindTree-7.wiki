@@ -17,7 +17,7 @@
 * Spring Caching _Done_
 * Spring JPA _Done_
 * Spring JMS _Done_
-* Spring Validation 
+* Spring Validation _Done_
 * Spring Security Password in Database 
 * Interceptor
 * ---Additional Topics--

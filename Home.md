@@ -9,14 +9,14 @@
 * Logging _Done_
 * Spring Boot _Done_
 * Spring Schedular, Batch _Done_
-* Spring WebSocket 
+* Spring WebSocket _Done_
 * Spring REST _Done_
 * Accessing Twitter feeds _Done_
 * Spring Transaction _Done_ 
 * Spring Security 
 * Spring Caching _Done_
 * Spring JPA 
-* Spring JMS 
+* Spring JMS _Done_
 * Spring Validation 
 * Spring Security Password in Database 
 * Interceptor
